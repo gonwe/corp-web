@@ -7,7 +7,12 @@
   <img src="https://img.shields.io/badge/Vite-5-646CFF?style=flat-square&logo=vite">
   <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript">
   <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square">
+  <a href="https://corp-web-o2u.pages.dev"><img src="https://img.shields.io/badge/Live_Demo-静水科技-4f46e5?style=flat-square"></a>
 </p>
+
+## 🎬 在线演示
+
+**[corp-web-o2u.pages.dev](https://corp-web-o2u.pages.dev)** — 以「静水科技」为演示数据的完整站点，包含首页 / 合作案例 / 新闻动态 / 关于我们 / 联系我们全部页面。
 
 ## ✨ 特性
 
