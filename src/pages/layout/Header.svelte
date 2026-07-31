@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { client } from '@/utils/global';
+	import { config } from '@/generated/config';
 
 	let scrolled = false;
 
@@ -19,8 +20,8 @@
 <header class:scrolled={scrolled}>
 	<div class="container nav-inner">
 		<a href="#/" class="logo">
-			<img src="assets/image/logo.svg" alt="Logo" />
-			<span class="logo-text">企业名称</span>
+			<img src={config.site.logo} alt="Logo" />
+			<span class="logo-text">{config.company.name}</span>
 		</a>
 
 		<nav class="nav-links">

@@ -1,5 +1,8 @@
 <script lang="ts">
-	import { newsList } from './news-data';
+	import { config } from '@/generated/config';
+	import type { NewsItem } from '@/generated/config';
+
+	const newsList: NewsItem[] = config.news.items;
 </script>
 
 <section class="page-hero">

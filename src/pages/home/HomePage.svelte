@@ -1,54 +1,22 @@
 <script lang="ts">
-	// 核心服务数据（【占位】 替换为你自己的服务）
-	const services = [
-		{
-			icon: '🚀',
-			title: '【服务一：数字化解决方案】',
-			desc: '【在这里描述你的第一项核心服务，说明它解决了什么问题、带来了什么价值。保持一两句话即可。】'
-		},
-		{
-			icon: '⚙️',
-			title: '【服务二：产品研发与定制】',
-			desc: '【在这里描述你的第二项核心服务，说明它的特色与优势。】'
-		},
-		{
-			icon: '🤝',
-			title: '【服务三：运营与支持】',
-			desc: '【在这里描述你的第三项核心服务，说明它如何为客户提供持续价值。】'
-		},
-		{
-			icon: '📊',
-			title: '【服务四：数据分析】',
-			desc: '【在这里描述你的第四项核心服务。】'
-		},
-		{
-			icon: '🔒',
-			title: '【服务五：安全保障】',
-			desc: '【在这里描述你的第五项核心服务。】'
-		},
-		{
-			icon: '🌐',
-			title: '【服务六：全球服务】',
-			desc: '【在这里描述你的第六项核心服务。】'
-		}
-	];
+	import { config } from '@/generated/config';
 
-	const stats = [
-		{ value: '【12】', label: '【年行业经验】' },
-		{ value: '【500】', label: '【服务客户】' },
-		{ value: '【98】', label: '【%客户满意】' },
-		{ value: '【24/7】', label: '【技术支持】' }
-	];
+	const services = config.services;
+	const stats = config.stats;
+	const advantages = config.advantages;
+	const c = config.company;
+	const site = config.site;
+	const cta = config.cta;
 </script>
 
 <!-- ============ Hero ============ -->
 <section class="hero">
 	<div class="container hero-inner">
 		<div class="hero-content">
-			<span class="badge badge-soft hero-badge">【行业领域】</span>
-			<h1 class="hero-title">让【业务方向】更简单</h1>
+			<span class="badge badge-soft hero-badge">{c.industry}</span>
+			<h1 class="hero-title">让{c.business}更简单</h1>
 			<p class="hero-subtitle">
-				【企业一句话介绍】
+				{c.hero_intro}
 			</p>
 			<div class="hero-actions">
 				<a href="#/contact" class="btn btn-primary">联系我们</a>
@@ -61,10 +29,9 @@
 					<span class="badge badge-soft">核心优势</span>
 				</div>
 				<ul class="hero-list">
-						<li><span class="tick">✓</span> 【优势一专业团队】</li>
-						<li><span class="tick">✓</span> 【优势二成熟方案】</li>
-						<li><span class="tick">✓</span> 【优势三完善售后】</li>
-						<li><span class="tick">✓</span> 【优势四快速响应】</li>
+					{#each advantages as adv}
+						<li><span class="tick">✓</span> {adv}</li>
+					{/each}
 				</ul>
 			</div>
 		</div>
@@ -90,7 +57,7 @@
 	<div class="container">
 		<div class="text-center">
 			<h2 class="section-title">我们的服务</h2>
-				<p class="section-subtitle mx-auto">【服务体系概括】</p>
+			<p class="section-subtitle mx-auto">{config.services_intro}</p>
 		</div>
 		<div class="grid grid-3">
 			{#each services as s}
@@ -109,13 +76,13 @@
 	<div class="container about-grid">
 		<div>
 			<span class="badge badge-soft mb-3">关于我们</span>
-			<h2 class="section-title">【公司名称】 — 【一句话定位】</h2>
-				<p class="text-secondary about-desc">
-					【公司详细介绍】
-				</p>
-				<p class="text-secondary about-desc">
-					【使命愿景补充】
-				</p>
+			<h2 class="section-title">{c.name} — {c.slogan}</h2>
+			<p class="text-secondary about-desc">
+				{c.intro}
+			</p>
+			<p class="text-secondary about-desc">
+				{c.vision}
+			</p>
 			<a href="#/about-us" class="btn btn-primary">了解更多 →</a>
 		</div>
 		<div class="about-visual">
@@ -128,8 +95,8 @@
 <section class="section">
 	<div class="container">
 		<div class="cta card text-center">
-			<h2 class="cta-title">准备好开始合作了吗？</h2>
-			<p class="cta-subtitle text-secondary">联系我们，获取专属【解决方案】方案</p>
+			<h2 class="cta-title">{cta.title}</h2>
+			<p class="cta-subtitle text-secondary">{cta.subtitle.replace('{解决方案}', cta.solution)}</p>
 			<div class="cta-actions">
 				<a href="#/contact" class="btn btn-primary">立即咨询</a>
 				<a href="#/partner" class="btn btn-ghost">查看案例</a>

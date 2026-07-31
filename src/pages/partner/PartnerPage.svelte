@@ -1,39 +1,9 @@
 <script lang="ts">
-	// 合作伙伴名称（【占位】 替换为你自己的客户/合作伙伴）
-	const partners = [
-		'【客户一】',
-		'【客户二】',
-		'【客户三】',
-		'【客户四】',
-		'【客户五】',
-		'【客户六】',
-		'【客户七】',
-		'【客户八】'
-	];
+	import { config } from '@/generated/config';
+	import type { FlowItem } from '@/generated/config';
 
-	// 合作流程
-	const steps = [
-		{
-			icon: '📞',
-			title: '【联系】',
-			desc: '【联系步骤说明】'
-		},
-		{
-			icon: '💬',
-			title: '【沟通】',
-			desc: '【沟通步骤说明】'
-		},
-		{
-			icon: '✍️',
-			title: '【签约】',
-			desc: '【签约步骤说明】'
-		},
-		{
-			icon: '🚀',
-			title: '【交付】',
-			desc: '【交付步骤说明】'
-		}
-	];
+	const partners: string[] = config.partner.clients;
+	const steps: FlowItem[] = config.partner.flow;
 </script>
 
 <!-- ============ 页面标题 ============ -->
@@ -41,7 +11,7 @@
 	<div class="container text-center">
 		<span class="badge badge-soft mb-3">合作伙伴</span>
 		<h1 class="page-title">合作案例</h1>
-		<p class="section-subtitle mx-auto">【合作伙伴整体介绍】</p>
+		<p class="section-subtitle mx-auto">{config.partner.intro}</p>
 	</div>
 </section>
 
@@ -50,7 +20,7 @@
 	<div class="container">
 		<div class="text-center">
 			<h2 class="section-title">战略合作伙伴</h2>
-			<p class="section-subtitle mx-auto">【合作伙伴列表说明】</p>
+			<p class="section-subtitle mx-auto">{config.partner.list_intro}</p>
 		</div>
 		<div class="grid grid-4">
 			{#each partners as name}
@@ -67,7 +37,7 @@
 	<div class="container">
 		<div class="text-center">
 			<h2 class="section-title">合作流程</h2>
-			<p class="section-subtitle mx-auto">【合作流程整体说明】</p>
+			<p class="section-subtitle mx-auto">{config.partner.flow_intro}</p>
 		</div>
 		<div class="grid grid-4">
 			{#each steps as step, index}

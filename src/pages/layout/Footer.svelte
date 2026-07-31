@@ -1,9 +1,13 @@
+<script lang="ts">
+	import { config } from '@/generated/config';
+</script>
+
 <footer>
 	<div class="container footer-top">
 		<div class="footer-brand">
-			<img src="assets/image/logo.svg" alt="Logo" class="footer-logo" />
+			<img src={config.site.logo} alt="Logo" class="footer-logo" />
 			<p class="footer-desc text-muted">
-				企业一句话简介。这里是【你的企业愿景】。
+				{config.company.vision}
 			</p>
 		</div>
 
@@ -17,22 +21,22 @@
 
 		<div class="footer-col">
 			<h4>联系我们</h4>
-			<p><span class="text-muted">电话：</span>【你的联系电话】</p>
-			<p><span class="text-muted">邮箱：</span>contact@example.com</p>
-			<p><span class="text-muted">地址：</span>【你的公司地址】</p>
+			<p><span class="text-muted">电话：</span>{config.contact.phone}</p>
+			<p><span class="text-muted">邮箱：</span>{config.contact.email}</p>
+			<p><span class="text-muted">地址：</span>{config.contact.address}</p>
 		</div>
 
 		<div class="footer-col">
 			<h4>关注我们</h4>
-			<img src="assets/image/qrcode.svg" alt="微信" class="qr" />
-			<p class="text-muted qr-label">微信公众号</p>
+			<img src={config.contact.qrcode} alt="微信" class="qr" />
+			<p class="text-muted qr-label">{config.contact.qrcode_label}</p>
 		</div>
 	</div>
 
 	<div class="footer-bottom">
 		<div class="container between">
-			<span>© 【年份】 企业名称. All rights reserved.</span>
-			<a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">【你的ICP备案号】</a>
+			<span>© {config.site.copyright_year} {config.site.company_name}. All rights reserved.</span>
+			<a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">{config.site.icp}</a>
 		</div>
 	</div>
 </footer>

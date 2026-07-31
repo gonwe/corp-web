@@ -1,10 +1,11 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { getNewsById } from './news-data';
+	import { config } from '@/generated/config';
+	import type { NewsItem } from '@/generated/config';
 
 	export let params: { id: number };
 
-	const news = getNewsById(Number(params?.id));
+	const news: NewsItem | undefined = config.news.items.find(item => item.id === Number(params?.id));
 
 	onMount(() => {
 		window.scrollTo(0, 0);

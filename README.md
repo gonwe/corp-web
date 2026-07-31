@@ -38,45 +38,53 @@ npm run publish    # 打包为 zip
 
 ## ✏️ 定制你的公司信息
 
-模板中所有 `【占位内容】` 都是你需要替换的地方：
+**只需编辑根目录 `config.yaml`**，所有站点内容（公司信息、服务、联系方式、新闻、合作伙伴等）都在里面集中配置。修改后重新 `npm run build` 即可，无需改动任何源码。
 
-| 文件 | 内容 |
-|------|------|
-| `index.html` | 站点标题、SEO 描述、favicon |
-| `src/pages/layout/Header.svelte` | Logo、导航 |
-| `src/pages/layout/Footer.svelte` | 联系方式、ICP 备案号 |
-| `src/pages/home/HomePage.svelte` | 首页 hero、服务、统计数据 |
-| `src/pages/about-us/AboutPage.svelte` | 公司简介、价值观 |
-| `src/pages/news/news-data.ts` | 新闻数据（或接入后端 API） |
-| `src/pages/contact/ContactPage.svelte` | 地址、电话、邮箱、地图 |
-| `src/utils/request.ts` | API_BASE（如接入后端） |
-| `public/assets/image/logo.png` | 替换为公司 Logo |
+`config.yaml` 包含：
+
+| 配置块 | 内容 |
+|--------|------|
+| `site` | 站点标题、SEO 描述、Logo、ICP 备案号、版权年份 |
+| `company` | 公司名称、定位、简介、愿景、行业 |
+| `advantages` | 首页核心优势列表 |
+| `stats` | 首页/关于页数据统计 |
+| `services` | 核心服务（图标 + 标题 + 描述） |
+| `cta` | 首页 CTA 文案 |
+| `about` | 关于页：发展历程、业务范围、荣誉、价值观 |
+| `partner` | 合作伙伴 logo 墙、合作流程 |
+| `news` | 新闻列表（标题/日期/摘要/正文） |
+| `contact` | 电话、邮箱、地址、工作时间、地图 iframe |
+
+图片替换：Logo、二维码等图片放在 `public/assets/image/` 下，在 `config.yaml` 中更新路径即可。
 
 ### 接入后端
 
-页面数据目前为静态占位。接入后端时：
+页面数据目前来自 `config.yaml`（静态）。接入后端时：
 
 1. 在 `src/utils/request.ts` 中设置 `API_BASE`
-2. 调用对应 API 函数（`getNews` / `getBanner` 等）替换静态数据
+2. 调用对应 API 函数（`getNews` / `getBanner` 等）替换静态配置
 
 ## 📁 项目结构
 
 ```
-├── index.html              # 入口 HTML
+├── config.yaml            # 🎯 唯一配置源 — 改这里即可
+├── index.html             # 入口 HTML（title/desc/favicon 由脚本自动更新）
+├── scripts/gen-config.mjs # 配置生成脚本
 ├── src/
-│   ├── main.ts             # 应用入口
-│   ├── App.svelte          # 路由配置
-│   ├── style/main.css      # 设计系统 (CSS 变量 + 工具类)
-│   ├── utils/              # 工具函数 (request 等)
+│   ├── main.ts            # 应用入口
+│   ├── App.svelte         # 路由配置
+│   ├── style/main.css     # 设计系统 (CSS 变量 + 工具类)
+│   ├── generated/         # 自动生成的 config.ts（勿手动修改）
+│   ├── utils/             # 工具函数 (request 等)
 │   └── pages/
-│       ├── layout/         # Header / Footer
-│       ├── home/           # 首页
-│       ├── about-us/       # 关于我们
-│       ├── news/           # 新闻动态
-│       ├── partner/        # 合作案例
-│       ├── contact/        # 联系我们
-│       └── router/         # SPA 路由
-└── public/assets/          # 静态资源 (图片/字体)
+│       ├── layout/        # Header / Footer
+│       ├── home/          # 首页
+│       ├── about-us/      # 关于我们
+│       ├── news/          # 新闻动态
+│       ├── partner/       # 合作案例
+│       ├── contact/       # 联系我们
+│       └── router/        # SPA 路由
+└── public/assets/         # 静态资源 (图片/字体)
 ```
 
 ## 📄 第三方资源

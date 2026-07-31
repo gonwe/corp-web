@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { config } from '@/generated/config';
+
 	let name = '';
 	let contract = '';
 	let content = '';
@@ -15,7 +17,7 @@
 	<div class="container text-center">
 		<span class="badge badge-soft mb-3">联系我们</span>
 		<h1 class="page-title">联系我们</h1>
-		<p class="section-subtitle mx-auto">【这里写一句欢迎语，鼓励客户联系你们】</p>
+		<p class="section-subtitle mx-auto">{config.contact.welcome}</p>
 	</div>
 </section>
 
@@ -25,34 +27,34 @@
 		<div>
 			<h2 class="section-title">联系方式</h2>
 			<div class="info-card card">
-				<div class="info-item">
-					<span class="info-icon">📍</span>
-					<div>
-						<div class="info-label text-muted">公司地址</div>
-						<div class="info-value">【你的公司地址】</div>
+					<div class="info-item">
+						<span class="info-icon">📍</span>
+						<div>
+							<div class="info-label text-muted">公司地址</div>
+							<div class="info-value">{config.contact.address}</div>
+						</div>
 					</div>
-				</div>
-				<div class="info-item">
-					<span class="info-icon">📞</span>
-					<div>
-						<div class="info-label text-muted">联系电话</div>
-						<div class="info-value">【你的联系电话】</div>
+					<div class="info-item">
+						<span class="info-icon">📞</span>
+						<div>
+							<div class="info-label text-muted">联系电话</div>
+							<div class="info-value">{config.contact.phone}</div>
+						</div>
 					</div>
-				</div>
-				<div class="info-item">
-					<span class="info-icon">✉️</span>
-					<div>
-						<div class="info-label text-muted">电子邮箱</div>
-						<div class="info-value">contact@example.com</div>
+					<div class="info-item">
+						<span class="info-icon">✉️</span>
+						<div>
+							<div class="info-label text-muted">电子邮箱</div>
+							<div class="info-value">{config.contact.email}</div>
+						</div>
 					</div>
-				</div>
-				<div class="info-item">
-					<span class="info-icon">🕘</span>
-					<div>
-						<div class="info-label text-muted">工作时间</div>
-						<div class="info-value">【周一至周五 9:00 - 18:00】</div>
+					<div class="info-item">
+						<span class="info-icon">🕘</span>
+						<div>
+							<div class="info-label text-muted">工作时间</div>
+							<div class="info-value">{config.contact.worktime}</div>
+						</div>
 					</div>
-				</div>
 			</div>
 		</div>
 
@@ -89,14 +91,20 @@
 
 <section class="section-soft section">
 	<div class="container">
-		<div class="map-placeholder">
-			<div class="map-icon">🗺️</div>
-			<h3>地图占位</h3>
-			<p class="text-secondary">在此处嵌入你们公司的地图位置</p>
-			<p class="map-hint text-muted">
-				使用示例：&lt;iframe src="https://lbs.amap.com/tools/showmap?1_宽_高_经度_纬度&amp;公司名&amp;地址"&gt;&lt;/iframe&gt;
-			</p>
-		</div>
+		{#if config.contact.map_iframe}
+			<div class="map-embed">
+				{@html config.contact.map_iframe}
+			</div>
+		{:else}
+			<div class="map-placeholder">
+				<div class="map-icon">🗺️</div>
+				<h3>地图占位</h3>
+				<p class="text-secondary">在此处嵌入你们公司的地图位置</p>
+				<p class="map-hint text-muted">
+					使用示例：&lt;iframe src="https://lbs.amap.com/tools/showmap?1_宽_高_经度_纬度&amp;公司名&amp;地址"&gt;&lt;/iframe&gt;
+				</p>
+			</div>
+		{/if}
 	</div>
 </section>
 
@@ -199,6 +207,19 @@
 	.success-icon {
 		font-size: 3rem;
 		margin-bottom: var(--space-4);
+	}
+
+	/* 地图嵌入 */
+	.map-embed {
+		border-radius: var(--radius-lg);
+		overflow: hidden;
+	}
+
+	.map-embed iframe {
+		width: 100%;
+		min-height: 320px;
+		border: 0;
+		display: block;
 	}
 
 	/* 地图占位 */

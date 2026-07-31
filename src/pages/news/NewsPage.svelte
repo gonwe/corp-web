@@ -1,12 +1,15 @@
 <script lang="ts">
-	import { newsList } from './news-data';
+	import { config } from '@/generated/config';
+	import type { NewsItem } from '@/generated/config';
+
+	const newsList: NewsItem[] = config.news.items;
 </script>
 
 <section class="page-hero">
 	<div class="container text-center">
 		<span class="badge badge-soft mb-3">新闻动态</span>
 		<h1 class="page-title">新闻动态</h1>
-		<p class="section-subtitle mx-auto">【这里用一句话介绍你们的新闻板块】</p>
+		<p class="section-subtitle mx-auto">{config.news.intro}</p>
 	</div>
 </section>
 

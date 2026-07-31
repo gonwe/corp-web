@@ -1,24 +1,17 @@
 <script lang="ts">
-	// 公司数据（【占位】 替换为你自己的内容）
-	const achievements = [
-		{ icon: '📈', value: '【15】', label: '【年行业深耕】' },
-		{ icon: '🤝', value: '【300】', label: '【服务客户数量】' },
-		{ icon: '🏅', value: '【50】', label: '【荣誉资质数量】' }
-	];
+	import { config } from '@/generated/config';
+	import type { StatItem, ValueItem } from '@/generated/config';
 
-	const values = [
-		{ icon: '🤝', title: '【核心价值观一】', desc: '【核心价值观一描述】' },
-		{ icon: '🚀', title: '【核心价值观二】', desc: '【核心价值观二描述】' },
-		{ icon: '💡', title: '【核心价值观三】', desc: '【核心价值观三描述】' }
-	];
+	const achievements: StatItem[] = config.about.honors;
+	const values: ValueItem[] = config.about.values;
 </script>
 
 <!-- ============ 页面标题 ============ -->
 <section class="page-header">
 	<div class="container text-center">
 		<span class="badge badge-soft mb-3">关于我们</span>
-		<h1 class="page-title">关于【公司名称】</h1>
-		<p class="section-subtitle mx-auto">【公司一句话介绍】</p>
+		<h1 class="page-title">{config.about.title_prefix}{config.company.name}</h1>
+		<p class="section-subtitle mx-auto">{config.about.intro}</p>
 	</div>
 </section>
 
@@ -27,13 +20,13 @@
 	<div class="container about-grid">
 		<div>
 			<span class="badge badge-soft mb-3">公司简介</span>
-			<h2 class="section-title">【公司名称】</h2>
-			<p class="text-secondary about-desc">【发展历程介绍】</p>
-			<p class="text-secondary about-desc">【业务范围与核心优势】</p>
+			<h2 class="section-title">{config.company.name}</h2>
+			<p class="text-secondary about-desc">{config.about.history}</p>
+			<p class="text-secondary about-desc">{config.about.scope}</p>
 			<a href="#/contact" class="btn btn-primary">联系我们 →</a>
 		</div>
 		<div class="about-visual">
-			<div class="about-image-placeholder">🖼️ 【公司图片】</div>
+			<div class="about-image-placeholder">🖼️ 公司图片</div>
 		</div>
 	</div>
 </section>
@@ -43,12 +36,11 @@
 	<div class="container">
 		<div class="text-center">
 			<h2 class="section-title">数据与荣誉</h2>
-			<p class="section-subtitle mx-auto">【数据荣誉展示说明】</p>
+			<p class="section-subtitle mx-auto">{config.about.honors_intro}</p>
 		</div>
 		<div class="grid grid-3">
 			{#each achievements as item}
 				<div class="card achievement-card">
-					<div class="achievement-icon">{item.icon}</div>
 					<div class="achievement-value text-primary">{item.value}</div>
 					<div class="achievement-label text-secondary">{item.label}</div>
 				</div>
@@ -62,7 +54,7 @@
 	<div class="container">
 		<div class="text-center">
 			<h2 class="section-title">核心价值观</h2>
-			<p class="section-subtitle mx-auto">【价值观整体介绍】</p>
+			<p class="section-subtitle mx-auto">{config.about.values_intro}</p>
 		</div>
 		<div class="grid grid-3">
 			{#each values as value}
@@ -129,11 +121,6 @@
 	.achievement-card {
 		text-align: center;
 		padding: var(--space-7) var(--space-6);
-	}
-
-	.achievement-icon {
-		font-size: 2.2rem;
-		margin-bottom: var(--space-4);
 	}
 
 	.achievement-value {
