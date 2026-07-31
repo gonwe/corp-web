@@ -1,7 +1,4 @@
 node_modules/
-public/build/
-public/css/
 dist/
-pnpm-lock.yaml
-stats.html
-
+.zip
+.DS_Store

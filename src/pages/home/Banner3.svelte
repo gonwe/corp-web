@@ -26,7 +26,7 @@
 	.slide p {
 		margin: 0;
 		font-size: 1.375rem;
-		font-family: BigYoungBoldGB;
+		font-family: "Source Han Sans CN", sans-serif; font-weight: 700;
 		font-weight: 400;
 		color: #0650bc;
 		position: absolute;

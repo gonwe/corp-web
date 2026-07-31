@@ -29,7 +29,7 @@
 
 	.banner-title {
 		font-size: 3.4375rem;
-		font-family: BigYoungBoldGB;
+		font-family: "Source Han Sans CN", sans-serif; font-weight: 700;
 		font-weight: 400;
 		color: #ffffff;
 		margin-bottom: 1.6875rem;
@@ -37,7 +37,7 @@
 
 	.banner-desc {
 		font-size: 1.625rem;
-		font-family: BigYoungBoldGB;
+		font-family: "Source Han Sans CN", sans-serif; font-weight: 700;
 		font-weight: 400;
 		color: #ffffff;
 	}
@@ -59,7 +59,7 @@
 		margin: 0;
 		letter-spacing: 0.1875rem;
 		font-size: 1.5rem;
-		font-family: BigYoungBoldGB;
+		font-family: "Source Han Sans CN", sans-serif; font-weight: 700;
 		font-weight: 400;
 		color: #ffffff;
 	}

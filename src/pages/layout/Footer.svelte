@@ -36,12 +36,12 @@
 				<p class="" style="font-size: 1.25rem; line-height: 32.0.3125rem;">
 					<!-- <img class="align-text-top  m-0 mr-2" src="assets/image/phone.png" alt=""> -->
 					<!-- <i class="fa fa-phone mr-2 "></i> -->
-					<i class="fa fa-phone-square mr-2" /> 028-26222228
+					<i class="fa fa-phone-square mr-2" /> {{你的联系电话}}
 				</p>
 				<p class="mt-2 mb-2" style="font-size: 1rem; line-height: 32.0.3125rem;">
 					<!-- <img class="align-text-top m-0 mr-2" src="assets/image/address.png" alt=""> -->
 					<i class="fa fa-map-marked-alt mr-2" />
-					四川省资阳市雁江区外环路西三段139号1号楼5A04号
+					{{你的公司地址}}
 				</p>
 				<p class="mb-4" style="font-size: 1rem; line-height: 32.0.3125rem;">
 					<!-- <img class="align-text-top m-0 mr-2" src="assets/image/address.png" alt=""> -->

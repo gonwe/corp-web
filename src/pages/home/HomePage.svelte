@@ -96,7 +96,7 @@
 
 		{#if showPhone}
 			<div class="phone-content text-center">
-				<p class="mb-0">028-26222228</p>
+				<p class="mb-0">{{你的联系电话}}</p>
 			</div>
 		{/if}
 	</div>

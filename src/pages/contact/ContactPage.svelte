@@ -49,25 +49,25 @@
 										<img src="assets/image/contact/adress.png" alt="" />
 										地址
 									</h5>
-									<p style="font-size: 0.875rem;">四川省资阳市雁江区外环路西三段139号1号楼5A04号</p>
-								</div>
-
-								<div style="margin-top: 3.9375rem;">
-									<h5 class="mt-1 mb-1 name-title" style=" line-height: 32.0.3125rem;">
-										<img src="assets/image/contact/phone.png" alt="" />
-										电话
-									</h5>
-									<p style="font-size: 0.875rem;">028-26222228</p>
-								</div>
+								<p style="font-size: 0.875rem;">{{你的公司地址}}</p>
 							</div>
-							<div class="col-6 item">
-								<div>
-									<h5 class="mt-1 mb-1 name-title" style=" line-height: 32.0.3125rem;">
-										<img src="assets/image/contact/mailbox.png" alt="" />
-										邮编
-									</h5>
-									<p style="font-size: 0.875rem;">641300</p>
-								</div>
+
+							<div style="margin-top: 3.9375rem;">
+								<h5 class="mt-1 mb-1 name-title" style=" line-height: 32.0.3125rem;">
+									<img src="assets/image/contact/phone.png" alt="" />
+									电话
+								</h5>
+								<p style="font-size: 0.875rem;">{{你的联系电话}}</p>
+							</div>
+						</div>
+						<div class="col-6 item">
+							<div>
+								<h5 class="mt-1 mb-1 name-title" style=" line-height: 32.0.3125rem;">
+									<img src="assets/image/contact/mailbox.png" alt="" />
+									邮编
+								</h5>
+								<p style="font-size: 0.875rem;">{{你的邮编}}</p>
+							</div>
 								<div style="margin-top: 3.9375rem;">
 									<h5 class="mt-1 mb-1 name-title" style=" line-height: 32.0.3125rem;">
 										<img src="assets/image/contact/email.png" alt="" />
@@ -85,8 +85,8 @@
 		<div style="height: 38.625rem;width:100%;margin: 0 auto;margin-bottom: 1.125rem" bind:this={map}>
 			{#if map?.clientHeight && map?.clientWidth}
 				<!-- svelte-ignore a11y-missing-attribute -->
-				<iframe
-					src={`https://lbs.amap.com/tools/showmap?1_${map?.clientWidth}_${map?.clientHeight}_104.608116_30.073528&=%E5%92%8C%E6%B3%B0%E5%A0%82%E5%8C%BB%E8%8D%AF%E7%A7%91%E6%8A%80%E9%9B%86%E5%9B%A2&=%E5%9B%9B%E5%B7%9D%E7%9C%81%E8%B5%84%E9%98%B3%E5%B8%82%E9%9B%81%E6%B1%9F%E5%8C%BA%E5%A4%96%E7%8E%AF%E8%B7%AF%E8%A5%BF%E4%B8%89%E6%AE%B5139%E5%8F%B71%E5%8F%B7%E6%A5%BC5A04%E5%8F%B7&=&=028-26222228&=`} />
+					<iframe
+						src={`https://lbs.amap.com/tools/showmap?1_${map?.clientWidth}_${map?.clientHeight}_104.100000_30.500000&=%E5%AE%A2%E6%88%B7%E4%BC%81%E4%B8%9A&=%E5%9C%B0%E5%9D%80&=&=`} />
 			{/if}
 		</div>
 	</div>
@@ -143,7 +143,7 @@
 	}
 
 	.box-2 div {
-		font-family: FZDaBiaoSong-B06S;
+		font-family: "Source Han Sans CN", sans-serif; font-weight: 700;
 		font-weight: 400;
 		color: #ffffff;
 		text-shadow: -0.125rem 0.3125rem 2.0625rem rgba(25, 45, 98, 0.21);
