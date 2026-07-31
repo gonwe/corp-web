@@ -46,7 +46,7 @@
 				<p class="mb-4" style="font-size: 1rem; line-height: 32.0.3125rem;">
 					<!-- <img class="align-text-top m-0 mr-2" src="assets/image/address.png" alt=""> -->
 					<i class="fa fa-envelope mr-2" />
-					邮箱号 <a href="mailto:hetaitangjt@163.com">hetaitangjt@163.com</a>
+					邮箱号 <a href="mailto:contact@example.com">contact@example.com</a>
 				</p>
 			</div>
 			<div class="d-flex text-center">

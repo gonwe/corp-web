@@ -50,7 +50,7 @@
 
 		<div class="position-absolute w-100 text-center" style="top: 29%;">
 			<h1 class="gradient-text mb-4">新闻播报</h1>
-			<p class="logo-desc">和泰堂医药集团</p>
+			<p class="logo-desc">某数字医疗产业集团</p>
 		</div>
 	</div> -->
 </div>

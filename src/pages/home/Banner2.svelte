@@ -7,7 +7,7 @@
 		<img {src} height="100%" width="100%" class="img-fluid" alt="" />
 		<div class="container position-absolute banner-text-container">
 			<div class="position-absolute w-100 text-right">
-				<h1 class="banner-title">和泰堂互联网医院</h1>
+				<h1 class="banner-title">互联网医院平台</h1>
 				<p class="banner-desc">全科在线诊疗优选合作平台</p>
 				<div class="banner-content float-right">
 					<img src="assets/image/banner/banner2-circle.png" class="position-absolute" alt="" />

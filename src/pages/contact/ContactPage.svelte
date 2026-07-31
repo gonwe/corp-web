@@ -73,7 +73,7 @@
 										<img src="assets/image/contact/email.png" alt="" />
 										邮箱号
 									</h5>
-									<p style="font-size: 0.875rem;">hetaitangjt@163.com</p>
+									<p style="font-size: 0.875rem;">contact@example.com</p>
 								</div>
 							</div>
 						</div>

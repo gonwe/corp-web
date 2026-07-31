@@ -66,7 +66,7 @@ async function publish(dist, mode = 'production') {
 	}
 
 	console.log('开始压缩dist目录为zip文件');
-	const zipFilePath = `HetaitangWeb.zip`; // Set the desired path for the resulting zip file
+	const zipFilePath = `dist.zip`; // Set the desired path for the resulting zip file
 	await compressDirectory(`${dist}`, zipFilePath);
 
 	console.log(green('项目构建完成'));

@@ -18,7 +18,7 @@
 
 	let newsList = [];
 	let currentNews = {
-		synopsis: '和泰堂健康将一如既往',
+		synopsis: '示例健康平台将一如既往',
 		coverUrl: 'assets/image/news/pic.png'
 	};
 
@@ -39,7 +39,7 @@
 
 		<div class="position-absolute w-100 text-center" style="top: 29%;">
 			<h1 class="gradient-text mb-4">新闻播报</h1>
-			<p class="logo-desc">和泰堂医药集团</p>
+			<p class="logo-desc">某数字医疗产业集团</p>
 		</div>
 	</div> -->
 </div>

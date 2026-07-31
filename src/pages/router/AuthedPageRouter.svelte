@@ -18,7 +18,7 @@
 	const onPageChanged = (location: RouteDetail) => {
 		if ((location.route as string) in AuthedPages) {
 			page = AuthedPages[location.route as string];
-			document.title = `${page.title}-和泰堂医药科技集团`;
+			document.title = `${page.title}-示例企业`;
 		}
 	};
 

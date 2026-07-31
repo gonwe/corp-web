@@ -39,14 +39,14 @@
 				<div class="position-absolute" style="width: 34.375rem; top: 5rem; left: 62%;">
 					<h5 class="text-white" style="font-size: 1.375rem;">关于我们</h5>
 					<div class="mt-4 about-us-desc">
-						<p>和泰堂医药科技集团，以“医+药+养”为特色的新型发展战略，以数字化、产业化创新医药流通模式，实现全产业链的高效、创新的新型服务体系。</p>
+						<p>某数字医疗产业集团，以“医+药+养”为特色的新型发展战略，以数字化、产业化创新医药流通模式，实现全产业链的高效、创新的新型服务体系。</p>
 						<p>
-							和泰堂医药科技集团抢抓数字医疗产业发展机遇，结合产业发展的综合需要，整合集团旗下五大系统服务商，帮助产业链上的企业提供从建设到运营的全生命周期协同服务。帮助慢性病患者、老年人的用药需求提供全生命周期的指导服务，协助管理好老年群体自身健康、安全、康养等居家养老服务，经过团队的努力，公司已成为数字医药产业集群化、配套服务多元化、运营赋能规模化的数字医药产业综合服务商。
+							某数字医疗产业集团抢抓数字医疗产业发展机遇，结合产业发展的综合需要，整合集团旗下五大系统服务商，帮助产业链上的企业提供从建设到运营的全生命周期协同服务。帮助慢性病患者、老年人的用药需求提供全生命周期的指导服务，协助管理好老年群体自身健康、安全、康养等居家养老服务，经过团队的努力，公司已成为数字医药产业集群化、配套服务多元化、运营赋能规模化的数字医药产业综合服务商。
 						</p>
 						<p>
-							集团全资和控股企业包括和泰堂互联网科技有限公司、和泰堂互联网医院有限公司、和泰堂大药房有限公司、和泰堂智慧药房有限公司等5家医疗、医药全资控股企业，以全产业链条的业务布局赋能数字医药创新企业，帮助需要数字化经营的企业转型、升级改造，并为地方政府提供运营、协助监管的落地解决方案。
+							集团全资和控股企业包括互联网科技有限公司（示例）、互联网医院平台有限公司、大药房连锁有限公司（示例）、智慧药房运营有限公司（示例）等5家医疗、医药全资控股企业，以全产业链条的业务布局赋能数字医药创新企业，帮助需要数字化经营的企业转型、升级改造，并为地方政府提供运营、协助监管的落地解决方案。
 						</p>
-						<p>未来和泰堂医药科技集团将一如既往，当好产业建设的“引领者”，产业落地的“服务生”。</p>
+						<p>未来某数字医疗产业集团将一如既往，当好产业建设的“引领者”，产业落地的“服务生”。</p>
 
 						<p>
 							业务板块：药品供应链管理、B2B平台、B2C平台、O2O平台、互联网医院、DTP专业药房、零售连锁标准药房、24小时智慧无人药房、24小时便利店、无陪护康养服务。
@@ -96,7 +96,7 @@
 		<div class="row">
 			<div class="col-lg-8 offset-lg-2">
 				<div class="site-heading text-center">
-					<h4>和泰堂成员</h4>
+					<h4>集团成员</h4>
 				</div>
 			</div>
 		</div>
@@ -108,27 +108,27 @@
 			style="width: 19.875rem;height: 5.25rem; background: linear-gradient(0deg, #E2E8FB 0%, #FFFFFF 100%);">
 			<h1 class="p-0 m-0 text-center position-absolute big-number" style="z-index: 1;">01</h1>
 
-			<p class="p-0 m-0 number-name" style="z-index: 99;">四川和泰堂互联网医院有限公司</p>
+			<p class="p-0 m-0 number-name" style="z-index: 99;">四川互联网医院平台有限公司</p>
 		</div>
 		<div
 			class="text-center vertical-center mx-2 mb-2 position-relative"
 			style="width: 19.875rem;height: 5.25rem; background: linear-gradient(0deg, #E2E8FB 0%, #FFFFFF 100%);">
 			<h1 class="p-0 m-0 text-center position-absolute big-number" style="z-index: 1;">02</h1>
 
-			<p class="p-0 m-0 number-name" style="z-index: 99;">四川和泰堂互联网科技有限公司</p>
+			<p class="p-0 m-0 number-name" style="z-index: 99;">互联网科技有限公司（示例）</p>
 		</div>
 		<div
 			class="text-center vertical-center mx-2 mb-2 position-relative"
 			style="width: 19.875rem;height: 5.25rem; background: linear-gradient(0deg, #E2E8FB 0%, #FFFFFF 100%);">
 			<h1 class="p-0 m-0 text-center position-absolute big-number" style="z-index: 1;">03</h1>
 
-			<p class="p-0 m-0 number-name" style="z-index: 99;">四川和泰堂大药房连锁有限公司</p>
+			<p class="p-0 m-0 number-name" style="z-index: 99;">大药房连锁有限公司（示例）</p>
 		</div>
 		<div
 			class="text-center vertical-center mx-2 mb-2 position-relative"
 			style="width: 19.875rem;height: 5.25rem; background: linear-gradient(0deg, #E2E8FB 0%, #FFFFFF 100%);">
 			<h1 class="p-0 m-0 text-center position-absolute big-number" style="z-index: 1;">04</h1>
-			<p class="p-0 m-0 number-name" style="z-index: 99;">四川和泰堂药业有限公司</p>
+			<p class="p-0 m-0 number-name" style="z-index: 99;">药业有限公司（示例）</p>
 		</div>
 	</div>
 
@@ -137,20 +137,20 @@
 			class="text-center vertical-center mx-2 mb-2 position-relative"
 			style="width: 19.875rem;height: 5.25rem; background: linear-gradient(0deg, #E2E8FB 0%, #FFFFFF 100%);">
 			<h1 class="p-0 m-0 text-center position-absolute big-number" style="z-index: 1;">05</h1>
-			<p class="p-0 m-0 number-name" style="z-index: 99;">四川和泰堂专业药房有限公司</p>
+			<p class="p-0 m-0 number-name" style="z-index: 99;">专业药房有限公司（示例）</p>
 		</div>
 		<div
 			class="text-center vertical-center mx-2 mb-2 position-relative"
 			style="width: 19.875rem;height: 5.25rem; background: linear-gradient(0deg, #E2E8FB 0%, #FFFFFF 100%);">
 			<h1 class="p-0 m-0 text-center position-absolute big-number" style="z-index: 1;">06</h1>
 
-			<p class="p-0 m-0 number-name" style="z-index: 99;">四川和泰堂商贸有限公司</p>
+			<p class="p-0 m-0 number-name" style="z-index: 99;">商贸有限公司（示例）</p>
 		</div>
 		<div
 			class="text-center vertical-center mx-2 mb-2 position-relative"
 			style="width: 19.875rem;height: 5.25rem; background: linear-gradient(0deg, #E2E8FB 0%, #FFFFFF 100%);">
 			<h1 class="p-0 m-0 text-center position-absolute big-number" style="z-index: 1;">07</h1>
-			<p class="p-0 m-0 number-name" style="z-index: 99;">四川和泰堂智慧药房运营有限公司</p>
+			<p class="p-0 m-0 number-name" style="z-index: 99;">智慧药房运营有限公司（示例）</p>
 		</div>
 	</div>
 </div>

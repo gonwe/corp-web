@@ -6,7 +6,7 @@
 	let partners = [
 		{
 			title: '金舵手软件',
-			coverUrl: 'http://api.oc.schetaitang.com/Upload/2023/11/28/15234487343557.png',
+			coverUrl: 'https://api.example.com',
 			content:
 				'<p><span style="font-size: 14px;"> &nbsp; &nbsp; &nbsp; &nbsp;成都金舵手软件有限公司是国内医药行业软件精品提供商。公司拥有专业的开发团队、的服务团队、敬业的销售团队。</span></p><p><span style="font-size: 14px;"> &nbsp; &nbsp; &nbsp; &nbsp;公司坚持以“客户上”为服务宗旨，倡导“专业、务实、、创新”的企业精神。力求以快的速度、有效的方法、的技术为客户提供完善的信息化应用解决方案。</span></p>',
 			tenantId: 1300000000001,
@@ -19,7 +19,7 @@
 		},
 		{
 			title: '深圳医合智联',
-			coverUrl: 'http://api.oc.schetaitang.com/Upload/2023/11/28/15234478935237.png',
+			coverUrl: 'https://api.example.com',
 			content:
 				'<p><span style="color: rgb(34, 34, 34); background-color: rgb(255, 255, 255); font-size: 14px;"> &nbsp; &nbsp; &nbsp; &nbsp;深圳医智联科技有限公司，专注于医疗耗材、物资、设备管理的物联网解决方案，以物联网为基础，以用户体验为切入点，专注研发医院内各业务场景的物资、设备管理优化应用，自主研发医院内物流智能设备和信息平台产品，定制化的医疗物资场景内流通及管理解决方案，打造医院智能医居式集成服务解决方案。</span></p>',
 			tenantId: 1300000000001,
@@ -32,7 +32,7 @@
 		},
 		{
 			title: '桃子健康',
-			coverUrl: 'http://api.oc.schetaitang.com/Upload/2023/11/28/15234473645253.png',
+			coverUrl: 'https://api.example.com',
 			content:
 				'<p style="text-indent: 1.625rem; text-align: start;"><span style="font-size: 14px;">桃子健康抢抓数字医疗产业发展机遇，结合产业发展的综合需要，整合集团旗下五大服务商，帮助产业链上的企业提供从建设到运营的全生命周期协同服务。经过五年的努力，公司已成为数字医疗产业集群化、配套服务多元化、运营赋能规模化的数字医疗产业综合服务商。</span></p><p style="text-indent: 1.625rem; text-align: start;"><span style="font-size: 14px;">集团全资和控股企业包括成都华府医院、桃子互联网医院、海豚数字医疗产业园、九兴医药、康仁百草堂、桃华科技等9家医疗、医药公司，以全链条的业务布局赋能数字医疗创新企业，并为地方政府提供整体招商、运营、协助监管的落地解决方案。</span></p><p style="text-indent: 1.625rem; text-align: start;"><span style="font-size: 14px;">未来桃子健康将一如既往，当好产业建设的“引领者”，产业落地的“服务生”。</span></p>',
 			tenantId: 1300000000001,
