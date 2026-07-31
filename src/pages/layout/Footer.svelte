@@ -1,7 +1,7 @@
 <footer>
 	<div class="container footer-top">
 		<div class="footer-brand">
-			<img src="assets/image/logo.png" alt="Logo" class="footer-logo" />
+			<img src="assets/image/logo.svg" alt="Logo" class="footer-logo" />
 			<p class="footer-desc text-muted">
 				企业一句话简介。这里是【你的企业愿景】。
 			</p>
@@ -24,7 +24,7 @@
 
 		<div class="footer-col">
 			<h4>关注我们</h4>
-			<img src="assets/image/wechat.png" alt="微信" class="qr" />
+			<img src="assets/image/qrcode.svg" alt="微信" class="qr" />
 			<p class="text-muted qr-label">微信公众号</p>
 		</div>
 	</div>

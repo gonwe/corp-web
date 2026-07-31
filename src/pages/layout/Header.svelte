@@ -19,7 +19,7 @@
 <header class:scrolled={scrolled}>
 	<div class="container nav-inner">
 		<a href="#/" class="logo">
-			<img src="assets/image/logo.png" alt="Logo" />
+			<img src="assets/image/logo.svg" alt="Logo" />
 			<span class="logo-text">企业名称</span>
 		</a>
 

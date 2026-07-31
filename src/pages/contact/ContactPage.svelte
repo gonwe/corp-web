@@ -1,5 +1,4 @@
 <script lang="ts">
-	let map: HTMLDivElement;
 	let name = '';
 	let contract = '';
 	let content = '';
@@ -90,14 +89,13 @@
 
 <section class="section-soft section">
 	<div class="container">
-		<div class="map-container" bind:this={map}>
-			{#if map?.clientHeight && map?.clientWidth}
-				<!-- svelte-ignore a11y-missing-attribute -->
-				<iframe
-					src={`https://lbs.amap.com/tools/showmap?1_${map?.clientWidth}_${map?.clientHeight}_104.100000_30.500000&=%E5%AE%A2%E6%88%B7%E4%BC%81%E4%B8%9A&=%E5%9C%B0%E5%9D%80&=&`}
-					title="公司位置"
-				/>
-			{/if}
+		<div class="map-placeholder">
+			<div class="map-icon">🗺️</div>
+			<h3>地图占位</h3>
+			<p class="text-secondary">在此处嵌入你们公司的地图位置</p>
+			<p class="map-hint text-muted">
+				使用示例：&lt;iframe src="https://lbs.amap.com/tools/showmap?1_宽_高_经度_纬度&amp;公司名&amp;地址"&gt;&lt;/iframe&gt;
+			</p>
 		</div>
 	</div>
 </section>
@@ -203,18 +201,36 @@
 		margin-bottom: var(--space-4);
 	}
 
-	.map-container {
-		height: 380px;
+	/* 地图占位 */
+	.map-placeholder {
+		min-height: 320px;
 		border-radius: var(--radius-lg);
-		overflow: hidden;
-		border: 1px solid var(--border);
+		border: 2px dashed var(--border);
+		background: var(--bg);
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		text-align: center;
+		padding: var(--space-6);
 	}
 
-	iframe {
-		display: block;
-		height: 100%;
-		width: 100%;
-		border: none;
+	.map-icon {
+		font-size: 3rem;
+		margin-bottom: var(--space-4);
+	}
+
+	.map-placeholder h3 {
+		font-size: 1.2rem;
+		margin-bottom: var(--space-2);
+	}
+
+	.map-hint {
+		font-size: 0.8rem;
+		margin-top: var(--space-4);
+		max-width: 480px;
+		line-height: 1.6;
+		word-break: break-all;
 	}
 
 	@media (max-width: 768px) {
