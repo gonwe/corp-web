@@ -1,0 +1,10 @@
+@font-face {
+    font-family: 'Source Han Sans CN Bold';
+    src: local(''), local('SourceHanSansCN-Bold-Alphabetic'),
+        url('SourceHanSansCN-Bold-Alphabetic.woff2') format('woff2'),
+        url('SourceHanSansCN-Bold-Alphabetic.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+

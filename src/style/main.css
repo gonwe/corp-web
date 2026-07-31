@@ -1,0 +1,21 @@
+/* 隐藏滚动条 */
+body::-webkit-scrollbar {
+	width: 0em;
+	/* 设置滚动条宽度 */
+}
+
+body::-webkit-scrollbar-track {
+	background: transparent;
+	/* 设置滚动条轨道背景色 */
+}
+
+body::-webkit-scrollbar-thumb {
+	background-color: transparent;
+	/* 设置滚动条滑块颜色 */
+}
+
+/* 隐藏滚动条（仅适用于Firefox） */
+body {
+	scrollbar-width: thin;
+	scrollbar-color: transparent transparent;
+}

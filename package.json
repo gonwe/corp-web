@@ -1,0 +1,33 @@
+{
+	"name": "svelte-quick-web-template",
+	"version": "1.0.0",
+	"description": "A Svelte.js project",
+	"author": "gonwe",
+	"type": "module",
+	"scripts": {
+		"dev": "vite --host",
+		"build": "vite build",
+		"publish": "node scripts/publish.js --production"
+	},
+	"devDependencies": {
+		"@sveltejs/vite-plugin-svelte": "^3.0.1",
+		"@tsconfig/svelte": "^3.0.0",
+		"colors": "^1.4.0",
+		"fast-glob": "^3.2.12",
+		"prettier": "^2.8.8",
+		"prettier-plugin-svelte": "^2.10.1",
+		"svelte": "^4.0.5",
+		"svelte-preprocess": "^5.0.4",
+		"tslib": "^2.6.0",
+		"typescript": "^5.1.6",
+		"uglify-js": "^3.17.4",
+		"vite": "^5.0.2"
+	},
+	"dependencies": {
+		"archiver": "^6.0.1",
+		"notyf": "^3.10.0",
+		"svelte-fast-marquee": "^0.7.0",
+		"svelte-spa-router": "^3.3.0",
+		"swiper": "^11.0.4"
+	}
+}
