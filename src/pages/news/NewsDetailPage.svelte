@@ -1,138 +1,91 @@
 <script lang="ts">
-	import { getNeswDetail } from '@/utils/request';
 	import { onMount } from 'svelte';
-	import { formatDate, newsListStore } from './NewsPage.svelte';
-	let newsDetail;
-	export let params: {
-		id: number;
-	};
+	import { getNewsById } from './news-data';
 
-	$: {
-		console.log(params);
-		getDetail();
-	}
+	export let params: { id: number };
 
-	let lastId;
-	let nextId;
+	const news = getNewsById(Number(params?.id));
 
 	onMount(() => {
-		// 页面默认回到顶部
-
-		getDetail();
-	});
-
-	async function getDetail() {
 		window.scrollTo(0, 0);
-		sessionStorage.getItem('newsList');
-		const news = JSON.parse(sessionStorage.getItem('newsList')) || [];
-		// console.log(news);
-
-		if (news.length > 0 && params.id) {
-			newsDetail = news.find(item => item.id == params.id);
-			let currentIndex = news.findIndex(item => item.id == params.id);
-			lastId = news[currentIndex - 1];
-			nextId = news[currentIndex + 1];
-		} else {
-			newsDetail = await getNeswDetail(params.id || 15165554792389);
-		}
-		// console.log(newsDetail, lastId, nextId);
-	}
+	});
 </script>
 
-<div class="content-less bottom-shape text-light center-item text-color position-relative" style="z-index: 0;">
-	<img src="assets/image/news/banner.png" height="37.5rem" width="100%" class="img-fluid" alt="" />
-	<!-- <div class="container position-absolute" style="width: 46.9375rem;height: 41rem; z-index: 99;top: 50%; left: 50%; transform: translate(-50%, -50%);">
-		<img src="assets/image/home/bluelight.png" class="position-absolute" alt="" />
-
-		<div class="position-absolute w-100 text-center" style="top: 29%;">
-			<h1 class="gradient-text mb-4">新闻播报</h1>
-			<p class="logo-desc">某数字医疗产业集团</p>
-		</div>
-	</div> -->
-</div>
-
-<div class="news-area default-padding">
-	<div class="container">
-		<div class="news-item">
-			<h5>{newsDetail?.title}</h5>
-			<p class="news-date">{formatDate(newsDetail?.createTime)}</p>
-			<div class="border-bottom border-top pt-4 pb-4">
-				<!-- <img src={newsDetail?.coverUrl} class="img-fluid" alt="" /> -->
-				<p class="mb-3">
-					{#if newsDetail?.content}
-						{@html newsDetail.content}
-					{/if}
-				</p>
-				<!-- <p class="mb-3">
-					这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容...
-				</p>
-				<p class="mb-3">
-					这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容...
-				</p>
-				<p class="mb-3">
-					这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容...
-				</p>
-				<p class="mb-3">
-					这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容...
-				</p>
-				<p class="mb-3">
-					这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容，这是一段新闻内容...
-				</p> -->
-			</div>
-
-			<div class="mt-4">
-				<div class="d-flex">
-					<div>上一篇</div>
-					<div class="mx-4">
-						{#if lastId}
-							<a href="#/news/list/{lastId.id}">{lastId.title}</a>
-						{:else}
-							<a href="#" on:click|preventDefault={() => {}}>无</a>
-						{/if}
-					</div>
-				</div>
-				<div class="d-flex">
-					<div>下一篇</div>
-					<div class="mx-4">
-						{#if nextId}
-							<a href="#/news/list/{nextId.id}">{nextId.title}</a>
-						{:else}
-							<a href="#" on:click|preventDefault={() => {}}>无</a>
-						{/if}
-					</div>
-				</div>
-			</div>
-		</div>
+<section class="page-hero">
+	<div class="container text-center">
+		<a href="#/news" class="back-link">← 返回新闻列表</a>
 	</div>
-</div>
+</section>
+
+<section class="section">
+	<div class="container article">
+		{#if news}
+			<h1 class="article-title">{news.title}</h1>
+			<div class="article-meta text-muted">
+				<span>发布于 {news.date}</span>
+			</div>
+			<div class="article-content">
+				{#each news.content.split('\n') as para}
+					{#if para.trim()}
+						<p>{para.trim()}</p>
+					{/if}
+				{/each}
+			</div>
+			<div class="article-footer">
+				<a href="#/news" class="btn btn-outline">← 返回新闻列表</a>
+			</div>
+		{:else}
+			<div class="text-center">
+				<p class="text-secondary">文章不存在</p>
+				<a href="#/news" class="btn btn-primary mt-4">返回新闻列表</a>
+			</div>
+		{/if}
+	</div>
+</section>
 
 <style scoped>
-	.container {
-		width: 56.25rem;
-	}
-	.news-item {
-		cursor: pointer;
-		padding: 1.375rem;
-		/* padding-top: 0; */
-	}
-	.news-item h5 {
-		font-size: 1rem;
-		font-family: Source Han Sans CN Medium;
-		font-weight: 500;
-		color: #222222;
+	.page-hero {
+		background: linear-gradient(180deg, var(--bg-soft), var(--bg));
+		padding: var(--space-6) 0;
 	}
 
-	.news-item p {
-		font-size: 0.875rem;
-		font-family: Source Han Sans CN;
-		font-weight: 300;
-		color: #222222;
+	.back-link {
+		color: var(--text-secondary);
+		font-size: 0.9rem;
 	}
 
-	.news-item .news-date {
-		font-size: 0.875rem;
-		font-family: Source Han Sans CN;
-		font-weight: 300;
-		color: #aeaeae;
+	.back-link:hover {
+		color: var(--primary);
+	}
+
+	.article {
+		max-width: 800px;
+	}
+
+	.article-title {
+		font-size: 2rem;
+		margin-bottom: var(--space-3);
+	}
+
+	.article-meta {
+		font-size: 0.9rem;
+		margin-bottom: var(--space-6);
+		padding-bottom: var(--space-5);
+		border-bottom: 1px solid var(--border);
+	}
+
+	.article-content {
+		line-height: 2;
+		color: var(--text);
+	}
+
+	.article-content p {
+		margin-bottom: var(--space-4);
+	}
+
+	.article-footer {
+		margin-top: var(--space-7);
+		padding-top: var(--space-5);
+		border-top: 1px solid var(--border);
 	}
 </style>

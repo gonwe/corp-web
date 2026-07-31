@@ -1,209 +1,225 @@
 <script lang="ts">
 	let map: HTMLDivElement;
+	let name = '';
+	let contract = '';
+	let content = '';
+	let submitted = false;
 
-	$: {
-		console.warn(map?.clientWidth, map?.clientHeight);
+	function onSubmit(e: Event) {
+		e.preventDefault();
+		// 【接入后端后在此调用 postFeedBack API】
+		submitted = true;
 	}
 </script>
 
-<!-- Start Banner ============================================= -->
-<div class="content-less bottom-shape text-light center-item text-color position-relative" style="z-index: 0;">
-	<img src="assets/image/contact/join-us.png" height="37.5rem" width="100%" class="img-fluid" alt="" />
-	<!-- <div
-		class="container position-absolute"
-		style="width: 46.9375rem;height: 34.375rem; z-index: 99;top: 50%; left: 50%; transform: translate(-50%, -50%);display: flex;
-		justify-content: center;">
-		<div class="position-absolute text-center" style="top: 36%; ">
-			<div class="box position-relative">
-				<img src="assets/image/contact/border.png" alt="" />
-				<div class="box-1">
-					<div>合作共赢</div>
+<section class="page-hero">
+	<div class="container text-center">
+		<span class="badge badge-soft mb-3">联系我们</span>
+		<h1 class="page-title">联系我们</h1>
+		<p class="section-subtitle mx-auto">【这里写一句欢迎语，鼓励客户联系你们】</p>
+	</div>
+</section>
+
+<section class="section">
+	<div class="container contact-grid">
+		<!-- 联系信息 -->
+		<div>
+			<h2 class="section-title">联系方式</h2>
+			<div class="info-card card">
+				<div class="info-item">
+					<span class="info-icon">📍</span>
+					<div>
+						<div class="info-label text-muted">公司地址</div>
+						<div class="info-value">【你的公司地址】</div>
+					</div>
 				</div>
-				<div class="box-2">
-					<div class="jia">加</div>
-					<div class="ru">入</div>
-					<div class="wo">我</div>
-					<div class="men">们</div>
+				<div class="info-item">
+					<span class="info-icon">📞</span>
+					<div>
+						<div class="info-label text-muted">联系电话</div>
+						<div class="info-value">【你的联系电话】</div>
+					</div>
 				</div>
-			</div>
-			<p class="logo-desc text-center">
-				打造全国区域性连锁医药企业，打通全产业链零售终端市场，多渠道、多元 化经营策略提升顾客粘性，实现医药产业健康发展的闭环。
-			</p>
-		</div>
-	</div> -->
-</div>
-
-<!-- Start 联系我们 ============================================= -->
-<div class="contact-area pt-0 mt-0 pb-4" style="background-color: #F7F7F7;">
-	<div class="container p-2 pt-0" style="background: #fff;border-radius: 1.1875rem;position: relative;top: -3.6875rem;">
-		<div class="works-about-area overflow-hidden">
-			<div class="company-about-items company-padding pt-5">
-				<div class="align-center">
-					<div class="info" style="width: 100%;">
-						<h5>联系我们</h5>
-
-						<div class="row" style="padding-left: 9rem; margin-top:4.1875rem">
-							<div class="col-6 item">
-								<div>
-									<h5 class="mt-1 mb-1 name-title" style=" line-height: 32.0.3125rem;">
-										<img src="assets/image/contact/adress.png" alt="" />
-										地址
-									</h5>
-								<p style="font-size: 0.875rem;">{{你的公司地址}}</p>
-							</div>
-
-							<div style="margin-top: 3.9375rem;">
-								<h5 class="mt-1 mb-1 name-title" style=" line-height: 32.0.3125rem;">
-									<img src="assets/image/contact/phone.png" alt="" />
-									电话
-								</h5>
-								<p style="font-size: 0.875rem;">{{你的联系电话}}</p>
-							</div>
-						</div>
-						<div class="col-6 item">
-							<div>
-								<h5 class="mt-1 mb-1 name-title" style=" line-height: 32.0.3125rem;">
-									<img src="assets/image/contact/mailbox.png" alt="" />
-									邮编
-								</h5>
-								<p style="font-size: 0.875rem;">{{你的邮编}}</p>
-							</div>
-								<div style="margin-top: 3.9375rem;">
-									<h5 class="mt-1 mb-1 name-title" style=" line-height: 32.0.3125rem;">
-										<img src="assets/image/contact/email.png" alt="" />
-										邮箱号
-									</h5>
-									<p style="font-size: 0.875rem;">contact@example.com</p>
-								</div>
-							</div>
-						</div>
+				<div class="info-item">
+					<span class="info-icon">✉️</span>
+					<div>
+						<div class="info-label text-muted">电子邮箱</div>
+						<div class="info-value">contact@example.com</div>
+					</div>
+				</div>
+				<div class="info-item">
+					<span class="info-icon">🕘</span>
+					<div>
+						<div class="info-label text-muted">工作时间</div>
+						<div class="info-value">【周一至周五 9:00 - 18:00】</div>
 					</div>
 				</div>
 			</div>
 		</div>
 
-		<div style="height: 38.625rem;width:100%;margin: 0 auto;margin-bottom: 1.125rem" bind:this={map}>
-			{#if map?.clientHeight && map?.clientWidth}
-				<!-- svelte-ignore a11y-missing-attribute -->
-					<iframe
-						src={`https://lbs.amap.com/tools/showmap?1_${map?.clientWidth}_${map?.clientHeight}_104.100000_30.500000&=%E5%AE%A2%E6%88%B7%E4%BC%81%E4%B8%9A&=%E5%9C%B0%E5%9D%80&=&=`} />
+		<!-- 联系表单 -->
+		<div>
+			<h2 class="section-title">给我们留言</h2>
+			{#if submitted}
+				<div class="card success-card text-center">
+					<div class="success-icon">✅</div>
+					<h3>提交成功</h3>
+					<p class="text-secondary">感谢您的留言，我们会尽快与您联系！</p>
+					<button class="btn btn-outline mt-4" on:click={() => (submitted = false)}>再发一条</button>
+				</div>
+			{:else}
+				<form class="card contact-form" on:submit={onSubmit}>
+					<label>
+						<span class="label-text">姓名</span>
+						<input type="text" placeholder="请输入您的姓名" bind:value={name} required />
+					</label>
+					<label>
+						<span class="label-text">联系方式</span>
+						<input type="text" placeholder="电话或邮箱" bind:value={contract} required />
+					</label>
+					<label>
+						<span class="label-text">留言内容</span>
+						<textarea placeholder="请输入您想咨询的内容" rows="5" bind:value={content} required></textarea>
+					</label>
+					<button type="submit" class="btn btn-primary btn-block">提交留言</button>
+				</form>
 			{/if}
 		</div>
 	</div>
-</div>
+</section>
 
-<style>
-	.box {
-		width: 30.8125rem;
-		height: 7.1875rem;
-		/* background: rgba(255, 255, 255, 0); */
-		/* border: 0.375rem solid #FFFFFF; */
+<section class="section-soft section">
+	<div class="container">
+		<div class="map-container" bind:this={map}>
+			{#if map?.clientHeight && map?.clientWidth}
+				<!-- svelte-ignore a11y-missing-attribute -->
+				<iframe
+					src={`https://lbs.amap.com/tools/showmap?1_${map?.clientWidth}_${map?.clientHeight}_104.100000_30.500000&=%E5%AE%A2%E6%88%B7%E4%BC%81%E4%B8%9A&=%E5%9C%B0%E5%9D%80&=&`}
+					title="公司位置"
+				/>
+			{/if}
+		</div>
+	</div>
+</section>
+
+<style scoped>
+	.page-hero {
+		background: linear-gradient(180deg, var(--bg-soft), var(--bg));
+		padding: var(--space-8) 0 var(--space-6);
 	}
 
-	.box-1 {
-		position: absolute;
-		top: -1.3125rem;
-		left: 10.3125rem;
-		margin: 0 auto;
-		/* transform: translate(50%, 0); */
-		width: 10.125rem;
-		height: 2.625rem;
-		background: #0830ac;
-		border-radius: 0.3125rem;
+	.page-title {
+		font-size: 2.4rem;
+		margin-bottom: var(--space-3);
 	}
 
-	.box-1 div {
-		/* height: 1.5625rem; */
-		font-size: 1.6875rem;
-		font-family: Source Han Sans CN;
-		font-weight: 400;
-		color: #ffffff;
-		line-height: 2.625rem;
-		text-align: center;
-		text-shadow: -0.125rem 0.3125rem 2.0625rem rgba(25, 45, 98, 0.21);
+	.contact-grid {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: var(--space-7);
+		align-items: start;
 	}
 
-	.logo-desc {
-		margin: 0 auto;
-		width: 25.5rem;
-		height: 2rem;
-		font-size: 0.75rem;
-		font-family: Adobe Heiti Std;
-		font-weight: normal;
-		color: #ffffff;
-		line-height: 1.1875rem;
-		margin-top: 2.375rem;
-	}
-
-	.box-2 {
+	.info-card {
 		display: flex;
-		position: absolute;
-		top: 4.5rem;
-		left: 3rem;
+		flex-direction: column;
+		gap: var(--space-5);
 	}
 
-	.box-2 div {
-		font-family: "Source Han Sans CN", sans-serif; font-weight: 700;
-		font-weight: 400;
-		color: #ffffff;
-		text-shadow: -0.125rem 0.3125rem 2.0625rem rgba(25, 45, 98, 0.21);
-		position: absolute;
+	.info-item {
+		display: flex;
+		align-items: flex-start;
+		gap: var(--space-4);
 	}
 
-	.jia {
-		margin-top: 0.25rem;
-		width: 7rem;
-		height: 7rem;
-		font-size: 8rem;
-		line-height: 1.75rem;
+	.info-icon {
+		font-size: 1.4rem;
+		width: 48px;
+		height: 48px;
+		border-radius: var(--radius);
+		background: rgba(79, 70, 229, 0.08);
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		flex-shrink: 0;
 	}
 
-	.ru {
-		left: 11rem;
-		position: absolute;
-		width: 6.875rem;
-		height: 6.125rem;
-		font-size: 10.875rem;
-		line-height: 1.5625rem;
+	.info-label {
+		font-size: 0.8rem;
+		margin-bottom: var(--space-1);
 	}
 
-	.wo {
-		position: absolute;
-		left: 14.5rem;
-		width: 5.0625rem;
-		height: 5.0625rem;
-		font-size: 5.375rem;
-		line-height: 3.75rem;
+	.info-value {
+		font-weight: 500;
 	}
 
-	.men {
-		position: absolute;
-		left: 31.0625rem;
-		width: 4.8125rem;
-		height: 5rem;
-		font-size: 5.375rem;
-		line-height: 3.75rem;
+	/* 表单 */
+	.contact-form {
+		display: flex;
+		flex-direction: column;
+		gap: var(--space-4);
 	}
+
+	.contact-form label {
+		display: flex;
+		flex-direction: column;
+		gap: var(--space-2);
+	}
+
+	.label-text {
+		font-size: 0.9rem;
+		font-weight: 500;
+		color: var(--text-secondary);
+	}
+
+	.contact-form input,
+	.contact-form textarea {
+		padding: 12px 16px;
+		border: 1px solid var(--border);
+		border-radius: var(--radius);
+		font-family: inherit;
+		font-size: 0.95rem;
+		transition: border-color 0.2s, box-shadow 0.2s;
+	}
+
+	.contact-form input:focus,
+	.contact-form textarea:focus {
+		outline: none;
+		border-color: var(--primary);
+		box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+	}
+
+	.btn-block {
+		width: 100%;
+		margin-top: var(--space-2);
+	}
+
+	.success-card {
+		padding: var(--space-8);
+	}
+
+	.success-icon {
+		font-size: 3rem;
+		margin-bottom: var(--space-4);
+	}
+
+	.map-container {
+		height: 380px;
+		border-radius: var(--radius-lg);
+		overflow: hidden;
+		border: 1px solid var(--border);
+	}
+
 	iframe {
 		display: block;
 		height: 100%;
 		width: 100%;
-		/* min-height: 25rem;
-		position: relative;
-		width: 100%;
-		z-index: 1;
-		padding: 0.9375rem;
-		box-shadow: 0 0.3125rem 1.875rem 0 rgba(214, 215, 216, 0.57); */
+		border: none;
 	}
 
-	.name-title {
-		font-size: 1.25rem;
-		font-family: Source Han Sans CN Medium;
-		font-weight: 500;
-		color: #222222;
-		line-height: 2.0625rem;
-	}
-	.name-title img {
-		vertical-align: middle;
+	@media (max-width: 768px) {
+		.contact-grid {
+			grid-template-columns: 1fr;
+		}
 	}
 </style>
