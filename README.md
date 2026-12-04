@@ -1,4 +1,40 @@
-# 🏢 corp-web · Svelte 静态企业官网模板
+# corp-web
+
+[English](#corp-web) | [简体中文](#简体中文)
+
+A static corporate website template built with Svelte 4, Vite 5 and TypeScript. Build to static HTML assets and deploy to a static host.
+
+[Live demo](https://corp-web-o2u.pages.dev)
+
+## Features
+
+- Home, case studies, news, about and contact pages.
+- Centralized content configuration in `config.yaml`.
+- Reusable Svelte components, CSS variables and hash-based SPA routing.
+- Static deployment to GitHub Pages, Cloudflare Pages, Netlify or Vercel.
+
+## Quick start
+
+```bash
+npm install
+npm run dev
+npm run build
+npm run publish
+```
+
+The dev server runs at http://localhost:5000. Build output is in `dist/`; the publish script packages it as a ZIP. Configure static hosting to build with `npm run build` and serve `dist`.
+
+## Customization
+
+Edit `config.yaml` for site metadata, company profile, advantages, statistics, services, calls to action, about, partners, news and contact details. Replace images under `public/assets/image/` and update the corresponding paths. Rebuild after making changes.
+
+The build script `scripts/gen-config.mjs` generates configuration used in `src/generated/`; do not edit generated files directly. Pages are in `src/pages/`, design tokens in `src/style/main.css`. To integrate a backend, configure `API_BASE` in `src/utils/request.ts` and replace static data with the relevant API calls.
+
+## License
+
+MIT. See [third-party licenses](THIRD_PARTY_LICENSES.md) for bundled assets, including Source Han Sans (SIL OFL 1.1).
+
+## 简体中文
 
 > 用 Svelte 开发，构建输出纯静态 HTML — 部署到任意静态托管
 
