@@ -2,6 +2,8 @@
 
 [English](#corp-web) | [简体中文](#简体中文)
 
+Maintainer: [gonwe](https://github.com/gonwe) · [Project standards](https://github.com/gonwe/gonwe/blob/main/PROJECT_STANDARDS.md)
+
 A static corporate website template built with Svelte 4, Vite 5 and TypeScript. Build to static HTML assets and deploy to a static host.
 
 [Live demo](https://corp-web-o2u.pages.dev)
